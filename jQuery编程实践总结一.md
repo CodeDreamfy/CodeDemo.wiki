@@ -1,8 +1,8 @@
 >本文主要汇总自己收集与总结的一些jquery代码片段与心得体会，与大家分享，如果有错误，请轻拍砖~
 
 1. **返回顶部按钮**
-
-       // Back to top
+        
+        // Back to top
         $('.top').click(function(e){
           e.preventDefault();
           $('html,body').animate({scrollTop:0});
