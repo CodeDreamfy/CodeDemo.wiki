@@ -40,3 +40,4 @@ fn(jQuery);
 ```
 第一个是当dom加载完成后执行的函数，第二个是一个匿名函数，传入jquery后里面形成了私有变量，通常用在JQuery插件开发中，起到了定义插件的私有域的作用。
 
+ - 参考 [不定义jquery插件，不要说会jquery](http://web.jobbole.com/86088/)
