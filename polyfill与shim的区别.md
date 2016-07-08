@@ -5,7 +5,7 @@
 2. 为旧版浏览器提供标准API
 
 ###shim
-1. 在新版api或者标准没有正式发布前，模拟实现未来的标准或api,类似于typeScript模仿es6的语法一样
+1. 在新版api或者标准没有正式发布前，模拟实现未来的标准或api,类似于typeScript向静态语言转变方向的实现一样；
 2. 同polyfill一样，实现旧版兼容；
 
 shim与polyfill的区别是： polyfill是shim的子集；
