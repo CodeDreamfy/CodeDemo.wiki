@@ -33,8 +33,17 @@ Android和IOS都会通过转换系数让控件适应屏幕的尺寸。一个按�
 
 ![](http://ww4.sinaimg.cn/mw690/a918db34jw1f5y14ah9lzj20go06labz.jpg)
 
+
 网页重构时使用的单位px，就是通常所说的像素，是网页设计中使用最多的长度单位。将显示器分成非常细小的方格，每个方格就是一个像素（这和我们理解的屏幕分辨率的1920px\*1080px的px是不同的）。不同设置下，方格的大小不一样。
 例如iPhone4S如果不设置viewport，他就会默认是980px，就像把屏幕分成980份（不是屏幕分辨率的640px哦！）。如果设置一个元素为100px\*100px，看起来就是屏幕的100/980
+
+####设备像素比(device pixel ratio)
+设备像素比简称为dpr，其定义了物理像素和设备独立像素的对应关系。它的值可以按下面的公式计算得到：
+>设备像素比 ＝ 物理像素 / 设备独立像素
+
+在JavaScript中，可以通过window.devicePixelRatio获取到当前设备的dpr。而在CSS中，可以通过-webkit-device-pixel-ratio，-webkit-min-device-pixel-ratio和 -webkit-max-device-pixel-ratio进行媒体查询，对不同dpr的设备，做一些样式适配(这里只针对webkit内核的浏览器和webview)。
+
+
 
 iPhone6的屏幕分辨率是1334\*750px，屏幕尺寸是4.7，ppi是326，所以系数是2x，那device-width就等于750/2=375px。
 iPhone6sPlus的屏幕分辨率是2208\*1242，屏幕尺寸是5.5，ppi是401，系数是3x，
@@ -45,6 +54,5 @@ iPhone6sPlus的屏幕分辨率是2208\*1242，屏幕尺寸是5.5，ppi是401，�
 
 当设置了viewport的时候，强制viewport的宽度等于设备宽度，如：iPhone6的设备宽度是375px；
 
-设备实际宽度=分辨率/drp
 
 以前的设计稿都是以640宽度设计的，因为那个时候只有iPhone4s、iPhone5，后来有了iPhone6，所有设计psd的时候，宽度随意，640或者750都可以。
