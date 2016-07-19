@@ -19,7 +19,7 @@ ppi指的是单位英寸内的像素密度，dpi指的是打印机单位英寸�
 
 >在android中，以160dpi为基准，1px=1dp，如果密度是320dpi，则2px=1dp
 
-Android和IOS都会通过转换系数让控件适应屏幕的尺寸。一个按钮给了44\*44dp的大小，在160dpi密度的时候，按钮就是44\*44px大小；在320dpi密度的时候，按钮就是88*88px的大小。不需要我们去书写多套尺寸
+Android和IOS都会通过转换系数让控件适应屏幕的尺寸。一个按钮给了44\*44dp的大小，在160dpi密度的时候，按钮就是44\*44px大小；在320dpi密度的时候，按钮就是88\*88px的大小。不需要我们去书写多套尺寸
 
 >px：就是通常所说的像素，使网页设计中使用最多的长度单位。将显示器分成非常细小的方格，每个方格就是一个像素。（网页重构中使用的px和屏幕分辨率的px不一定是一样的大小。）
 
@@ -27,8 +27,9 @@ Android和IOS都会通过转换系数让控件适应屏幕的尺寸。一个按�
 
 ####viewpoint
 手机浏览器是把页面放在一个虚拟的“窗口”（viewport）中，窗口可大于或小于手机的可视区域，一般手机默认viewport大于可视区域。这样不会破坏没有针对手机浏览器优化的网页的布局，用户可以通过平移和缩放来看网页的其他部分。
+
 简单的理解，viewport是严格等于浏览器的窗口。在桌面浏览器中，viewport就是浏览器窗口的宽度高度。但在移动端设备上就有点复杂。
-移动端的viewport太窄，为了能更好为CSS布局服务，所以提供了两个viewport:虚拟的viewportvisualviewport和布局viewportlayoutviewport。
+移动端的viewport太窄，为了能更好为CSS布局服务，所以提供了两个viewport:虚拟的*viewportvisualviewport*和布局*viewportlayoutviewport*。
 ```js
 <mete name="viewport" content="width=device-width initial-scale=1.0 maximum-scale=1.0 user-scalable=no" />
 ```
