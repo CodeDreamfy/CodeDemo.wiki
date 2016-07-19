@@ -62,7 +62,14 @@ iPhone6sPlus的屏幕分辨率是2208\*1242，屏幕尺寸是5.5，ppi是401，�
 
 适应视网膜屏幕分辨率的方法
 
-对于png、jpg、gif的基本思路是创建一个放大两倍的图片新版本，使用优化工具优化：[imageoptim](https://imageoptim.com/mac)、[tinypng](tinypng.com)压缩，之后看是否是用作css背景图片，不管是否都需要变为css背景图片，加上css媒体查询语句，以适应视网膜屏以及高dpi的屏幕：
+对于png、jpg、gif的基本思路是创建一个放大两倍的图片新版本，使用优化工具优化：[imageoptim](https://imageoptim.com/mac)、[tinypng](tinypng.com)压缩，
+判断是否需要手动继续进行锐度或者细节的优化，对于图标的话可能需要。
+
+如果不需要继续优化->是否是作为背景图片，如果不是则使用缩放后的图片，然后宽高按照原图片的大小设置属性或者css
+
+
+
+不管是否都需要变为css背景图片，加上css媒体查询语句，以适应视网膜屏以及高dpi的屏幕：
 ```css
 @media only screen and (-moz-min-device-pixel-ratio: 1.5), 
        only screen and (-o-min-device-pixel-ratio: 1.5),
@@ -74,3 +81,5 @@ iPhone6sPlus的屏幕分辨率是2208\*1242，屏幕尺寸是5.5，ppi是401，�
          }
 }
 ```
+如果是作为背景图片->如果是作为雪碧图则需要加：`background-size: wxpx hxpx;`否则：`background-size: 100%;`
+
