@@ -50,3 +50,33 @@ meta.setAttribute('content', 'initial-scale=' + 1/dpr + ', maximum-scale=' + 1/d
 
 在iphone6下的例子：
 我们使用动态设置viewport，在iphone6下，scale会被设置成1/2即0.5，其他手机是1/1即1.
+
+```js
+meta.setAttribute('content', 'initial-scale=' + 1/dpr + ', maximum-scale=' + 1/dpr + ', minimum-scale=' + 1/dpr + ', user-scalable=no');
+```
+
+以上原文转自[这里](http://www.alloyteam.com/2016/03/mobile-web-adaptation-tool-rem/)
+
+依据上面的方案，目前自己所使用的rem方案优化版本：
+1. 使用淘宝的flexible.js库，但是貌似不在继续维护了-主要做了设置根节点字体和缩放。
+2. 使用简易js动态计算根节点字体大小
+```js
+!(function(doc, win) {
+    var timer, docEle = doc.documentElement,
+    evt = "onorientationchange" in window ? "orientationchange": "resize",
+    setFontSize = function() {
+        var width = docEle.clientWidth;
+        var rem = 750 / 10;
+        width && (docEle.style.fontSize = ((width / 750) * rem) + "px");
+    };
+    win.addEventListener(evt,
+    function() {
+        clearTimeout(timer);
+        timer = setTimeout(setFontSize, 200);
+    },
+    false);
+    doc.addEventListener("DOMContentLoaded", setFontSize, false);
+  }(document, window));
+```
+> 上面两种都使用了gulp通过将px2rem了。
+不使用rem解决可以用另一种办法，通过判断屏幕dpr然后进行页面zoom缩放，这种方式比较简单，但是不适合做全屏。
