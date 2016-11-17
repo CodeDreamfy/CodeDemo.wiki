@@ -1,0 +1,37 @@
+普通适应屏幕的方式：
+
+1.  简单一点的页面，一般高度直接设置成固定值，宽度一般撑满整个屏，margin: 0 auto。
+2. 稍复杂一些的是利用百分比设置元素的大小来进行适配，或者利用flex等css去设置一些需要定制的宽度。
+3. 再复杂一些的响应式页面，需要利用css3的media query属性来进行适配，大致思路是根据屏幕不同大小，来设置对应的css样式。
+
+rem是依据根节点元素的字体大小来设定的，__移动端默认字体大小是16px__，那么10rem默认就是160px。
+####rem基准值计算
+1. 由于我们所写出的页面是要在不同的屏幕大小设备上运行的
+2. 所以我们在写样式的时候必须要先以一个确定的屏幕来作为参考，这个就由我们拿到的视觉稿来定
+3. 假如我们拿到的视觉稿是以iphone6的屏幕为基准设计的
+4. iPhone6的屏幕大小是375px,iPhone4/4s,5/5s屏幕宽度是320，
+因此目前我们的rem基准值是：37.5px
+```css
+rem = window.innerWidth/10     /*37.5px*/
+```
+>为什么要除以10呢，其实这个值是随便定义的,因为不想让html的font-size太大，当然也可以选择不除，只要在后面动态js计算时保证一样的值就可以
+
+####如何通过css动态的设置html的fontSize？
+* 通过css的media query去匹配
+```css
+@media (min-device-width : 375px) and (max-device-width : 667px) and (-webkit-min-device-pixel-ratio : 2){
+      html{font-size: 37.5px;}
+}
+```
+* 利用js去动态的去计算rem的基准值
+```js
+document.getElementsByTagName('html')[0].style.fontSize = window.innerWidth / 10 + 'px';
+```
+设计稿以iPhone6为准的话，dpr是2，那么我们拿到设计稿的时候，都会将设计稿的标注或者自己量出来的尺寸/2，这是因为：
+1. 设计给的稿子双倍的原因是iphone6这种屏幕属于高清屏，也即是设备像素比(device pixel ratio)dpr比较大，所以显示的像素较为清晰。
+2. 一般手机的dpr是1，iphone4，iphone5这种高清屏是2，iphone6s plus这种高清屏是3，可以通过js的window.devicePixelRatio获取到当前设备的dpr，所以iphone6给的视觉稿大小是（*2）750×1334了。
+3. 拿到了dpr之后，我们就可以在viewport meta头里，取消让浏览器自动缩放页面，而自己去设置viewport的content例如（这里之所以要设置viewport是因为我们要实现border1px的效果，假如我给border设置了1px，在scale的影响下，高清屏中就会显示成0.5px的效果）
+```js
+meta.setAttribute('content', 'initial-scale=' + 1/dpr + ', maximum-scale=' + 1/dpr + ', minimum-scale=' + 1/dpr + ', user-scalable=no');
+```
+
