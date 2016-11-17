@@ -31,7 +31,22 @@ document.getElementsByTagName('html')[0].style.fontSize = window.innerWidth / 10
 1. 设计给的稿子双倍的原因是iphone6这种屏幕属于高清屏，也即是设备像素比(device pixel ratio)dpr比较大，所以显示的像素较为清晰。
 2. 一般手机的dpr是1，iphone4，iphone5这种高清屏是2，iphone6s plus这种高清屏是3，可以通过js的window.devicePixelRatio获取到当前设备的dpr，所以iphone6给的视觉稿大小是（*2）750×1334了。
 3. 拿到了dpr之后，我们就可以在viewport meta头里，取消让浏览器自动缩放页面，而自己去设置viewport的content例如（这里之所以要设置viewport是因为我们要实现border1px的效果，假如我给border设置了1px，在scale的影响下，高清屏中就会显示成0.5px的效果）
+>window.devicePixelRatio是一个只读属性，它返回的是一个物理像素在当前显示的设备(垂直)上的一个独立像素的比例。没有回调函数或者是事件来监听这个值的改变.
+
 ```js
 meta.setAttribute('content', 'initial-scale=' + 1/dpr + ', maximum-scale=' + 1/dpr + ', minimum-scale=' + 1/dpr + ', user-scalable=no');
 ```
+配合sass或者less就比较方便了：
+```sass
+@function px2rem($px){
+    $rem : 75px;
+    @return ($px/$rem) + rem;
+}
+```
+双倍屏幕下就是375*2/100 = 75，这样就可以完全按照视觉稿上的尺寸来了。不用在/2了，这样做的好处是：
 
+1. 解决了图片高清问题。
+2. 解决了border 1px问题（我们设置的1px，在iphone上，由于viewport的scale是0.5，所以就自然缩放成0.5px）
+
+在iphone6下的例子：
+我们使用动态设置viewport，在iphone6下，scale会被设置成1/2即0.5，其他手机是1/1即1.
