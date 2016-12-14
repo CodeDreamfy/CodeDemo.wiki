@@ -1,1 +1,1 @@
-* (王昱森)[https://imys.ne]
+* [王昱森](https://imys.net)
