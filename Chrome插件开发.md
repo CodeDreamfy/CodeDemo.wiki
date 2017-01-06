@@ -1,6 +1,6 @@
-* [chrome入门](https://crxdoc-zh.appspot.com/extensions/getstarted)
+* [chrome - getstarted](https://crxdoc-zh.appspot.com/extensions/getstarted)
 * [360文档](http://open.chrome.360.cn/extension_dev/overview.html)
-* []()
+* [JS-api](https://crxdoc-zh.appspot.com/extensions/api_index)
 * []()
 * []()
 * []()
