@@ -10,3 +10,11 @@ nodemon supervisor这种东西，重启是没有选择的，也就是会清除�
 2、重启是会清除状态，如果仅仅是模板，那么没有什么状态。
 
 如果要不清楚状态，最好的方案是热替换。(所以java里面也有热替换，甚至线上服务器上也用热替换，因为不会中断服务)。
+
+什么是热加载/热替换，为什么要用热加载？
+
+用webpack-dev-server打包后的文件是放在内存的，你可以在浏览器输入localhost：8080/webpack-dev-server下看到那个打包后的文件，注意这里后面没有/。有/是运行打包后的文件，即整个程序。要看到物理存在的文件，用webpack命令
+
+https://stephenzhao.github.io/webpack-cn/docs/hot-module-replacement-with-webpack.html
+
+https://lihuanghe.github.io/2016/05/30/webpack-source-analyse.html
