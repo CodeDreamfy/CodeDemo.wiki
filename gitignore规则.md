@@ -1,11 +1,7 @@
 
-****
 
-**gitignore 官方[documentation](https://git-scm.com/docs/gitignore)**
+>一直比较困惑怎么样才能将一个项目里面所有存在的node_moudle文件给过滤掉，之前貌似node_module/是可以的，但是又感觉不对，要是在某一个子项目里面也有用到npm install，然后装了node_module会不会被过滤掉呢？
 
-****
-
-一直比较困惑怎么样才能将一个项目里面所有存在的node_moudle文件给过滤掉，之前貌似node_module/是可以的，但是又感觉不对，要是在某一个子项目里面也有用到npm install，然后装了node_module会不会被过滤掉呢？
 今天看了文档才发现原来是这样用的：
 ```js
 /**/node_module
@@ -34,6 +30,8 @@
 gitignore文件的目的是为了确保没有被Git跟踪的某些目录保持未跟踪状态。要停止跟踪当前跟踪文件，请使用`git rm --canched`
 
 
+###相关链接
+**gitignore 官方[documentation](https://git-scm.com/docs/gitignore)**
 
 
 
