@@ -37,3 +37,5 @@ BEM的最难的部分之一是决定何时启动和停止范围，何时使用�
 ###links
 
 [获取头部BEM语法](https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)
+[cssguidelin](http://cssguidelin.es/#bem-like-naming)
+[bem-methodology](https://www.smashingmagazine.com/2014/07/bem-methodology-for-small-projects/)
