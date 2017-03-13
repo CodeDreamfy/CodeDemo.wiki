@@ -1,5 +1,6 @@
-BEM：Block、Element、Modifier
-基本命名规则：
+> BEM：Block、Element、Modifier
+
+### 基本命名规则：
 
 是Block元素需要加上.block
 是什么Element需要加上 .block__elemName
@@ -9,7 +10,7 @@ BEM：Block、Element、Modifier
 
 修饰符是额外类名，它添加到块/元素 Dom节点，仅将修饰符添加到他们修饰的块元素上，保留原始类
 
-命名规则遵循以下模式：
+#### 命名规则遵循以下模式：
 ```css
 .block {}
 .block__element {}
@@ -26,7 +27,7 @@ BEM：Block、Element、Modifier
 .site-search--full {} /* Modifier */
 ```
 
-注意： 
+#### 注意： 
 
 当你使用BEM时，重要的是要记住，你不需要使用它的一切
 
