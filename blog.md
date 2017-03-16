@@ -15,7 +15,7 @@
 * [teclass -blog](http://newblog.tecclass.cn/summary/index)
 * [svg -个人博客学习](http://svgtrick.com/)
 * [张云龙 - blog](https://github.com/fouber/blog)
-* (黄玄)[http://huangxuan.me/]
+* [黄玄](http://huangxuan.me/)
 * [大搜车前端](http://f2e.souche.com/blog/)
 * [i前端博客](https://louiszhai.github.io/archives/)
 * [携程委员会](http://ued.ctrip.com/blog/)
