@@ -19,6 +19,7 @@
 * [大搜车前端](http://f2e.souche.com/blog/)
 * [i前端博客](https://louiszhai.github.io/archives/)
 * [携程委员会](http://ued.ctrip.com/blog/)
+* [万神劫](http://chaoskeh.com/)
 
 * [王昱森](https://imys.net)
 * [三清水](http://js8.in/)
