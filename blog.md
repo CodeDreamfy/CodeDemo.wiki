@@ -1,4 +1,5 @@
 #### 博客
+* [dev.qq](http://dev.qq.com/)
 * [前端踪迹](http://www.qinshenxue.com/#!/home)
 * [xufei](https://github.com/xufei/blog)
 * [Vojoy](https://github.com/VaJoy)
