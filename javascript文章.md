@@ -1,0 +1,1 @@
+* [我眼中的javascrip函数编程](http://taobaofed.org/blog/2017/03/16/javascript-functional-programing/)
