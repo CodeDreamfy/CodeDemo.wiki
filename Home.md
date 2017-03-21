@@ -8,3 +8,4 @@
 * [uncss](https://github.com/giakki/uncss)
 * [另一种压缩css的思路](https://luisant.ca/remynifier)
 * [flex 在线学习](https://yoksel.github.io/flex-cheatsheet/)
+* [十大经典排序算法](https://sort.hust.cc/)
