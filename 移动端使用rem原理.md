@@ -5,7 +5,7 @@
 3. 再复杂一些的响应式页面，需要利用css3的media query属性来进行适配，大致思路是根据屏幕不同大小，来设置对应的css样式。
 
 rem是依据根节点元素的字体大小来设定的，__移动端默认字体大小是16px__，那么10rem默认就是160px。
-####rem基准值计算
+#### rem基准值计算
 1. 由于我们所写出的页面是要在不同的屏幕大小设备上运行的
 2. 所以我们在写样式的时候必须要先以一个确定的屏幕来作为参考，这个就由我们拿到的视觉稿来定
 3. 假如我们拿到的视觉稿是以iphone6的屏幕为基准设计的
@@ -16,7 +16,7 @@ rem = window.innerWidth/10     /*37.5px*/
 ```
 >为什么要除以10呢，其实这个值是随便定义的,因为不想让html的font-size太大，当然也可以选择不除，只要在后面动态js计算时保证一样的值就可以
 
-####如何通过css动态的设置html的fontSize？
+#### 如何通过css动态的设置html的fontSize？
 * 通过css的media query去匹配
 ```css
 @media (min-device-width : 375px) and (max-device-width : 667px) and (-webkit-min-device-pixel-ratio : 2){
