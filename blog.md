@@ -1,4 +1,6 @@
 #### 博客
+* [玉伯](https://lifesinger.wordpress.com)
+* [otakustay](http://otakustay.com/)
 * [dev.qq](http://dev.qq.com/)
 * [前端踪迹](http://www.qinshenxue.com/#!/home)
 * [xufei](https://github.com/xufei/blog)
