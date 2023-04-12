@@ -1,1 +1,1 @@
-By CodeDreamfy 前端菜鸟 QQ：10277604
+By CodeDreamfy
